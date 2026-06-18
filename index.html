@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Marc González - Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: #05060a;
+  color: #d1d5db;
+  overflow-x: hidden;
+}
+
+/* BACKGROUND GRID */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: 
+    linear-gradient(rgba(0,255,255,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,255,0.05) 1px, transparent 1px);
+  background-size: 50px 50px;
+  z-index: -2;
+}
+
+/* NEON GLOW */
+.glow {
+  color: #00f5ff;
+  text-shadow: 0 0 10px #00f5ff, 0 0 20px #00f5ff;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #00f5ff;
+  animation: flicker 3s infinite;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #9ca3af;
+}
+
+@keyframes flicker {
+  0%, 100% {opacity: 1;}
+  50% {opacity: 0.6;}
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 15%;
+}
+
+h2 {
+  color: #00f5ff;
+  margin-bottom: 20px;
+  border-left: 4px solid #00f5ff;
+  padding-left: 10px;
+}
+
+/* CARDS */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(0,245,255,0.2);
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,245,255,0.2);
+}
+
+/* TAGS */
+.tag {
+  display: inline-block;
+  padding: 5px 10px;
+  margin: 5px 5px 0 0;
+  font-size: 12px;
+  border: 1px solid #00f5ff;
+  border-radius: 6px;
+  color: #00f5ff;
+}
+
+/* LINKS */
+a {
+  color: #00f5ff;
+  text-decoration: none;
+}
+a:hover {
+  text-shadow: 0 0 10px #00f5ff;
+}
+
+/* FADE IN ANIMATION */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <h1 class="glow">Marc González Carro</h1>
+  <p>Game Developer • Lead Programmer • Gameplay Engineer</p>
+  <p>
+    <a href="mailto:marcg8236@gmail.com">Email</a> |
+    <a href="https://github.com/MarcGonzalezCarro">GitHub</a> |
+    <a href="https://www.linkedin.com/in/marc-gonzalez-carro">LinkedIn</a>
+  </p>
+</div>
+
+<!-- ABOUT -->
+<section class="fade">
+  <h2>Sobre mí</h2>
+  <p>
+    Desarrollar mis capacidades técnicas y de adaptación trabajando en equipos y productos nuevos,
+    aportando conocimientos técnicos y actitud de crecimiento constante.
+  </p>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="fade">
+  <h2>Experiencia</h2>
+
+  <div class="card">
+    <h3>Monalien - Game Developer & Lead Programmer</h3>
+    <p>Desarrollo del videojuego <b>The Cheese-o-mancer</b></p>
+    <p>Gameplay systems, físicas, IA y programación principal del proyecto.</p>
+    <a href="https://thecheese-o-mancer.nicepage.io" target="_blank">
+      Ver proyecto
+    </a>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="fade">
+  <h2>Educación</h2>
+
+  <div class="card">
+    <p>Secundaria: 8.46 media</p>
+    <p>Bachillerato: 9.1 media</p>
+    <p>Ingeniería Informática - La Salle BCN (3 años)</p>
+    <p>Game Development - CITM Terrassa (actual)</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="fade">
+  <h2>Habilidades Técnicas</h2>
+
+  <div class="card">
+    <p><b>Lenguajes:</b> C, C++, C#, Python, SQL/PostgreSQL</p>
+    <p><b>Engines:</b> Unity, Unreal Engine, Godot</p>
+    <p><b>Tools:</b> Git, GitHub, Jira, Trello, IA tools</p>
+    <p><b>Áreas:</b> Gameplay systems, físicas, IA, colisiones</p>
+
+    <span class="tag">Unity</span>
+    <span class="tag">C#</span>
+    <span class="tag">Gameplay</span>
+    <span class="tag">AI</span>
+    <span class="tag">C++</span>
+  </div>
+</section>
+
+<!-- LANGUAGES -->
+<section class="fade">
+  <h2>Idiomas</h2>
+  <div class="card">
+    Español (nativo) • Catalán (nativo) • Inglés (C1) • Japonés básico
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 Marc González — Built with cyber energy ⚡
+</footer>
+
+<script>
+// scroll reveal
+const elements = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('show');
+    }
+  });
+});
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
